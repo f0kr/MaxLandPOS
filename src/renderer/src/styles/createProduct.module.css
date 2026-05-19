@@ -1,0 +1,86 @@
+.createProduct {  
+    width: 400px; /* Fixed width for the form */  
+    margin: 20px auto; /* Center the form on the page */  
+    padding: 20px; /* Padding around the content */  
+    border: 1px solid #ccc; /* Light gray border */  
+    border-radius: 8px; /* Rounded corners */  
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */  
+    background-color: #f9f9f9; /* Light background color */  
+}  
+
+.createProduct input{
+    text-align: end;
+}
+
+.header {  
+    display: flex;  
+    flex-direction: row-reverse;
+    justify-content: space-between;  
+    align-items: center;  
+    margin-bottom: 20px; /* Space below the header */  
+}  
+
+.header div {  
+    font-size: 1.5em; /* Larger font for the title */  
+}  
+ 
+
+.form {  
+    display: flex;  
+    flex-direction: column; /* Stack the form elements vertically */  
+}  
+
+.createProduct label {  
+    margin-bottom: 10px; /* Space between labels */  
+    font-weight: bold; /* Bold labels */  
+    text-align: end;
+}  
+
+.createProduct input[type="text"],  
+.createProduct input[type="number"],  
+.createProduct textarea,  
+.createProduct select {  
+    outline: none;
+    text-align: end;
+    margin-top: 5px; /* Space above inputs */  
+    padding: 10px; /* Padding inside the inputs */  
+    border: 1px solid #ccc; /* Light gray border */  
+    border-radius: 4px; /* Rounded corners for inputs */  
+    width: 100%; /* Full width of the parent */  
+    box-sizing: border-box; /* Ensure padding and border are included in width */  
+}  
+
+.createProduct textarea {  
+    resize: vertical; /* Allow vertical resizing only */  
+    height: 60px; /* Set a fixed height */  
+}  
+
+.imageLabel {  
+    position: relative; /* Position relative for better placement */  
+}  
+
+.imageLabel input {  
+    padding: 0; /* Remove padding from file input */  
+}  
+
+.createProduct button {  
+    margin-top: 10px; /* Space above buttons */  
+    padding: 10px; /* Padding for buttons */  
+    border: none; /* Remove border */  
+    border-radius: 4px; /* Rounded corners for buttons */  
+    color: white; /* White text color */  
+    font-weight: bold; /* Bold text */  
+    cursor: pointer; /* Pointer cursor on hover */  
+}  
+
+.save {  
+    background-color: #28a745; /* Green background for save */  
+}  
+
+.discard {  
+    background-color: #dc3545; /* Red background for discard */  
+}  
+
+.save:hover, .discard:hover {  
+    opacity: 0.9; /* Slight opacity effect on hover */  
+}

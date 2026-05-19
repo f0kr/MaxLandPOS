@@ -1,0 +1,217 @@
+/* controller.module.css */
+
+.controller {
+    display: grid;
+    background-color: white;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.controller div:not(.total) {
+    border: 1px solid rgba(0, 0, 0, 0.205);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease;
+}
+
+.controller div:hover:not(.total) {
+    background-color: lightgray;
+}
+
+.pay {
+    grid-column: 1/2;
+    grid-row: 2/5;
+    background-color: rgb(113, 75, 103);
+    color: white;
+}
+
+.delete {
+    grid-column: 1/2;
+    grid-row: 5/6;
+    background-color: rgba(113, 75, 81, 0.961);
+    color: white;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    grid-column: 1/5;
+    grid-row: 1/2;
+    background-color: rgb(231, 233, 237);
+    border-top: 1px solid rgba(0, 0, 0, 0.281);
+}
+
+.totalprice, .input {
+    border: none !important;
+}
+
+.receiptContainer {
+    display: none !important;
+    font-family: Arial, sans-serif;
+    width: 80mm;
+    margin: 0 auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: #000;
+  }
+  
+  .receipt {
+    display: grid;
+    grid-template-rows: auto auto auto auto 1fr auto;
+    grid-gap: 10px;
+  }
+  
+  .logoContainer {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  
+  .logoContainer img {
+    width: 150px;
+    height: auto;
+  }
+  
+  .date {
+    font-size: 12px;
+    text-align: left;
+  }
+  
+  .customerName {
+    font-size: 14px;
+    text-align: left;
+  }
+  
+  .invoiceNo {
+    font-size: 12px;
+    text-align: left;
+  }
+  
+  .itemsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+  }
+  
+  .itemsTable th,
+  .itemsTable td {
+    border: 1px solid #ccc;
+    padding: 5px;
+    text-align: left;
+    font-size: 12px;
+  }
+  
+  .itemsTable th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+  }
+  
+  .itemsTable td {
+    text-align: right;
+  }
+  
+  .itemsTable td:first-child {
+    text-align: left;
+  }
+  
+  .totalAmount {
+    font-weight: bold;
+    text-align: left;
+    font-size: 16px;
+    border-top: 2px solid #000;
+    padding-top: 10px;
+  }
+  
+  .footer {
+    display: table;
+    width: 100%;
+    text-align: right;
+    margin-top: 20px;
+    font-size: 12px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+  }
+  
+  .footerRow {
+    display: table-row;
+    margin-bottom: 5px;
+
+  }
+  
+  .footerRow div {
+    display: table-cell;
+    padding: 2px 5px;
+  }
+  
+  .footerRow div:first-child {
+    font-weight: bold;
+    width: 30%;
+    padding-left: 10px;
+  }
+  
+  .footerRow div:last-child {
+    width: 70%;
+  }
+  
+  
+  
+
+/* Toast  */
+/* Custom Toast Container */
+.Toastify__toast-container {
+    z-index: 9999; /* Ensure it's above other elements */
+    border: none !important;
+}
+
+/* Custom Toast Styles */
+.Toastify__toast {
+    border-radius: 8px !important;
+    background: linear-gradient(135deg, #1e3c72, #2a5298) !important;
+    color: #fff !important;
+    font-family: 'Roboto', sans-serif !important;
+    padding: 16px !important;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2) !important;
+    transition: transform 0.3s ease-in-out !important;
+}
+
+/* Toast on Enter Animation */
+.Toastify__toast--animate {
+    transform: scale(1.05);
+}
+
+/* Toast Close Button */
+.Toastify__close-button {
+    color: #fff;
+    opacity: 0.7;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.Toastify__close-button:hover,
+.Toastify__close-button:focus {
+    opacity: 1;
+}
+
+/* Success Toast */
+.Toastify__toast--success {
+    background: linear-gradient(135deg, #56ab2f, #a8e063);
+}
+
+/* Error Toast */
+.Toastify__toast--error {
+    background: linear-gradient(135deg, #e52d27, #b31217);
+}
+
+/* Info Toast */
+.Toastify__toast--info {
+    background: linear-gradient(135deg, #396afc, #2948ff);
+}
+
+/* Warning Toast */
+.Toastify__toast--warning {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+

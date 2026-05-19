@@ -1,0 +1,11 @@
+.nav{
+    display: flex;
+    flex-direction: row-reverse;
+    padding-right: 100px;
+    gap: 70px;
+}
+
+.nav{
+    background-color: #343a40;
+    color: #fff;
+}

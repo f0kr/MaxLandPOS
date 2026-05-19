@@ -1,0 +1,9 @@
+.paySide{
+    position: sticky;
+    top: 80px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-column: 1/2;
+    grid-row: 1/4;
+    max-height: 500px;
+}
